@@ -1,0 +1,14 @@
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\bin\Debug\net9.0\ex8.exe
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\bin\Debug\net9.0\ex8.deps.json
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\bin\Debug\net9.0\ex8.runtimeconfig.json
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\bin\Debug\net9.0\ex8.dll
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\bin\Debug\net9.0\ex8.pdb
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\obj\Debug\net9.0\ex8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\obj\Debug\net9.0\ex8.AssemblyInfoInputs.cache
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\obj\Debug\net9.0\ex8.AssemblyInfo.cs
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\obj\Debug\net9.0\ex8.csproj.CoreCompileInputs.cache
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\obj\Debug\net9.0\ex8.dll
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\obj\Debug\net9.0\refint\ex8.dll
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\obj\Debug\net9.0\ex8.pdb
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\obj\Debug\net9.0\ex8.genruntimeconfig.cache
+C:\Users\alunolab\Desktop\TBL2\ex8\ex8\obj\Debug\net9.0\ref\ex8.dll

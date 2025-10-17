@@ -1,0 +1,15 @@
+﻿using System;
+
+class Program
+{
+    static void Main()
+    {
+        string s1 = "Olá";
+        string s2 = "Olá";
+        string s3 = new string("Olá");
+        Console.WriteLine(s1 == s2);
+        Console.WriteLine(s1 == s3);
+        Console.WriteLine(object.ReferenceEquals(s1, s2));
+        Console.WriteLine(object.ReferenceEquals(s1, s3));
+    }
+}
